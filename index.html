@@ -488,7 +488,7 @@ html[lang=fr] [data-only]:not([data-only=fr]),html[lang=en] [data-only]:not([dat
     <div class="wrap grid2">
       <div>
         <h3>Une semaine à la synagogue</h3>
-        <ul class="week" style="margin-top:12px">
+        <ul class="week" id="week-hor" style="margin-top:12px">
           <li><b>Vendredi</b><span>Minha suivie de Chir Hachirim,<br>puis Arvit de Chabat à 18h00</span></li>
           <li><b>Samedi 9h00</b><span>Chaharit de Chabat, suivi d'un kidouch offert par un fidèle</span></li>
           <li><b>Samedi après-midi</b><span>Minha à <span class="minha-t">–</span> (1 h 30 avant la fin du Chabat), suivie de la séouda chlichit, puis Arvit et fin du Chabat</span></li>
@@ -837,9 +837,10 @@ const EV=[
  const jour=s=>new Date(s+"T12:00:00").toLocaleDateString(LOC,{weekday:"long",day:"numeric",month:"long"});
  const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
  const li=e=>`<li class="special"><b>${cap(jour(e.d))}${e.h?" · "+(LANG==="fr"?e.h:e.h.replace("h",":")):""}</b><span>${T(e.t)}${e.x?`<small>${T(e.x)}</small>`:""}</span></li>`;
- items.sort((a,b)=>a.d<b.d?-1:1);
+ const hm=h=>{const m=/(\d+)h(\d*)/.exec(h||"");return m?(+m[1])*60+(+m[2]||0):0};
+ items.sort((a,b)=>a.d!==b.d?(a.d<b.d?-1:1):hm(a.h)-hm(b.h));
  const wk=items.filter(e=>e.d>=t0&&e.d<lim7),ag=items.filter(e=>e.d>=lim7&&e.d<=lim120&&!e.rh);
- const ul=document.getElementById("week-home");if(ul&&wk.length)ul.insertAdjacentHTML("afterbegin",wk.map(li).join(""));
+ ["week-home","week-hor"].forEach(id=>{const ul=document.getElementById(id);if(ul&&wk.length)ul.insertAdjacentHTML("afterbegin",wk.map(li).join(""))});
  const box=document.getElementById("agenda-home");if(box&&ag.length){box.hidden=false;box.innerHTML=`<span class="label">Événements</span><h3 style="margin:4px 0 6px">À venir à la synagogue</h3><ul class="week">${ag.map(li).join("")}</ul>`}
 }
 
