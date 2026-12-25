@@ -78,3 +78,6 @@ Object.assign(I18N.he,{"Save the date · À Pau":"שמרו את התאריך · 
 Object.assign(I18N.en,{"📚 Rencontre avec une autrice":"📚 Meet the author","Lieu et détails à venir.":"Venue and details to follow."});
 Object.assign(I18N.he,{"📚 Rencontre avec une autrice":"📚 מפגש עם סופרת","Lieu et détails à venir.":"המקום והפרטים יפורסמו בהמשך."});
 Object.assign(I18N.he,{"Save the date":"שמרו את התאריך"});
+
+Object.assign(I18N.en,{"En ce moment":"Right now","Travaux à la synagogue":"Works at the synagogue","Une nouvelle moquette arrive, offerte par de généreux donateurs. Merci à eux !":"A new carpet is on its way, donated by generous benefactors. Our thanks to them!"});
+Object.assign(I18N.he,{"En ce moment":"בימים אלה","Travaux à la synagogue":"עבודות בבית הכנסת","Une nouvelle moquette arrive, offerte par de généreux donateurs. Merci à eux !":"שטיח חדש בדרך, מתנת תורמים נדיבים. תודה רבה להם!"});
