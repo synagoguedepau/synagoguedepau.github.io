@@ -396,8 +396,8 @@ html[lang=fr] [data-only]:not([data-only=fr]),html[lang=en] [data-only]:not([dat
           <li><b>Samedi 9h00</b><span>Chaharit de Chabat, suivi d'un kidouch</span></li>
           <li><b>Samedi après-midi</b><span>Minha à <span class="minha-t">–</span>, séouda chlichit, Arvit et fin du Chabat</span></li>
           <li><b>Dimanche 10h-12h</b><span>Makolette, l'épicerie casher</span></li>
-          <li><b>Dimanche 10h-12h</b><span>Talmud Torah pour les enfants</span></li>
-          <li><b>Jeudi 19h30</b><span>Cours de pensée juive</span></li>
+          <li><b>Dimanche 10h-12h</b><span>Talmud Torah pour les enfants<small data-until="2026-12-27">Pas au programme du dimanche 27 décembre</small></span></li>
+          <li><b>Jeudi 19h30</b><span>Cours de pensée juive<small data-until="2026-12-31">Pas au programme du jeudi 31 décembre</small></span></li>
         </ul>
         <p class="note">Les rendez-vous particuliers de la semaine (Roch Hodech, fêtes, conférences…) apparaissent en doré. Le programme est mis à jour chaque semaine.</p>
       </div>
@@ -499,8 +499,8 @@ html[lang=fr] [data-only]:not([data-only=fr]),html[lang=en] [data-only]:not([dat
           <li><b>Samedi 9h00</b><span>Chaharit de Chabat, suivi d'un kidouch offert par un fidèle</span></li>
           <li><b>Samedi après-midi</b><span>Minha à <span class="minha-t">–</span> (1 h 30 avant la fin du Chabat), suivie de la séouda chlichit, puis Arvit et fin du Chabat</span></li>
           <li><b>Dimanche 10h-12h</b><span>Makolette</span></li>
-          <li><b>Dimanche 10h-12h</b><span>Talmud Torah pour les enfants</span></li>
-          <li><b>Jeudi 19h30</b><span>Cours de pensée juive</span></li>
+          <li><b>Dimanche 10h-12h</b><span>Talmud Torah pour les enfants<small data-until="2026-12-27">Pas au programme du dimanche 27 décembre</small></span></li>
+          <li><b>Jeudi 19h30</b><span>Cours de pensée juive<small data-until="2026-12-31">Pas au programme du jeudi 31 décembre</small></span></li>
         </ul>
       </div>
       <div>
@@ -816,6 +816,7 @@ document.getElementById("all").innerHTML=H.map(r=>r[0]==="sep"?row(r):row(r,!upc
 /* ---- Rendez-vous particuliers (mis à jour chaque semaine d'après le programme du Rav) ----
    d = date (AAAA-MM-JJ), h = heure, t = intitulé, x = précision (facultatif), rh = true pour un office de Roch Hodech */
 const EV=[
+ {d:"2026-12-26",h:"9h00",t:"Chabat Hazak",x:"Conclusion du livre de Béréchit, puis kidouch vers 12h"},
  {d:"2027-01-24",h:"11h00",t:"Inauguration du Sefer Torah offert par les familles Suissa et Levy"}
 ];
 {
